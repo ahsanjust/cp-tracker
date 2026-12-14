@@ -13,7 +13,7 @@
       "name": "Codeforces",
       "handle": "Ahsan_",
       "profileUrl": "https://codeforces.com/profile/Ahsan_",
-      "solved": 3385,
+      "solved": 3389,
       "rating": 1774,
       "rank": "Expert",
       "maxRating": 1774,
@@ -25,7 +25,7 @@
       "category": "competitive",
       "fetchType": "codeforces_api",
       "icon": "cf",
-      "details": "Current 1713 \u2022 Peak 1774 (Expert) \u2022 3,385 problems solved across official rounds & practice"
+      "details": "Current 1713 \u2022 Peak 1774 (Expert) \u2022 3,389 problems solved across official rounds & practice"
     },
     {
       "id": "vjudge",
@@ -48,7 +48,7 @@
       "name": "LeetCode",
       "handle": "Ahsanul_haque_",
       "profileUrl": "https://leetcode.com/u/Ahsanul_haque_/",
-      "solved": 401,
+      "solved": 402,
       "rating": 2142,
       "rank": "Guardian",
       "badge": "Guardian (Top 1.24%)",
@@ -58,7 +58,7 @@
       "fetchType": "leetcode_api",
       "icon": "lc",
       "breakdown": {
-        "easy": 135,
+        "easy": 136,
         "medium": 187,
         "hard": 79
       },
@@ -214,7 +214,7 @@
       "name": "Serious OJ",
       "handle": "_ahsan_",
       "profileUrl": "https://serious-oj.com/user/_ahsan_",
-      "solved": 85,
+      "solved": 92,
       "rating": 650,
       "rank": "Expert",
       "badge": "Expert (650)",
@@ -226,5 +226,5 @@
       "details": "Rating: 650 Expert \u2022 272 Submissions \u2022 89 Accepted \u2022 Band 500-700"
     }
   ],
-  "lastUpdated": "2026-12-13T00:20:07.725797+00:00"
+  "lastUpdated": "2026-12-14T00:20:14.028594+00:00"
 }
