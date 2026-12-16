@@ -17,7 +17,7 @@
       "rating": 1774,
       "rank": "Expert",
       "maxRating": 1774,
-      "currentRating": 1713,
+      "currentRating": 1696,
       "currentRank": "Expert",
       "badge": "Expert (1774)",
       "color": "#3B82F6",
@@ -25,7 +25,7 @@
       "category": "competitive",
       "fetchType": "codeforces_api",
       "icon": "cf",
-      "details": "Current 1713 \u2022 Peak 1774 (Expert) \u2022 3,394 problems solved across official rounds & practice"
+      "details": "Current 1696 \u2022 Peak 1774 (Expert) \u2022 3,394 problems solved across official rounds & practice"
     },
     {
       "id": "vjudge",
@@ -226,5 +226,5 @@
       "details": "Rating: 650 Expert \u2022 272 Submissions \u2022 89 Accepted \u2022 Band 500-700"
     }
   ],
-  "lastUpdated": "2026-12-15T00:18:46.852960+00:00"
+  "lastUpdated": "2026-12-16T00:17:46.804485+00:00"
 }
